@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="W$qHj.;k$XL;8tOZzd;i">MC</variable><variable type="KIND_SpriteKind" id="$wrc8!EX^{Sq~atZ;4L`">Player</variable><variable type="KIND_SpriteKind" id="msOHz,9}JJ9MR/5p=5E`">Projectile</variable><variable type="KIND_SpriteKind" id="FXL|#^_.R|s~[CpwNLKP">Food</variable><variable type="KIND_SpriteKind" id="pYxA[;QGke^Vk#]m{.)|">Enemy</variable></variables><block type="pxt-on-start" id="fob|*keNf)FyLXP8[dam" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="]u}rwc~m:H1ix7(:a{3;"><field name="VAR" id="W$qHj.;k$XL;8tOZzd;i">MC</field><value name="VALUE"><shadow type="math_number" id="Ha*s+}=qW`klAj0uUb|a"><field name="NUM">0</field></shadow><block type="spritescreate" id="E5^Ub.$BoqN[ND7n)]vb"><value name="img"><shadow type="screen_image_picker" id="U-#p]8#X)[R3Fb-l(?{C"><field name="img">img`
+. . . . . 3 3 3 . 3 3 3 . . . . 
+. . . 3 3 7 7 3 3 3 7 3 3 . . . 
+. . 3 3 7 7 7 7 7 7 7 7 3 . . . 
+. . 3 7 9 7 7 9 9 7 7 9 3 . . . 
+. 3 9 9 7 7 3 3 3 9 7 9 9 3 . . 
+. 3 3 3 3 3 b b 3 3 3 3 3 . . . 
+. . . 3 b b b b b b b 3 . . . . 
+. . . 3 b 3 b b b 3 b 3 . . . . 
+. . . 3 b b b b b b b 3 . . . . 
+. 3 3 3 3 3 3 3 3 3 3 3 3 3 . . 
+. 3 b 3 8 8 9 9 9 8 8 3 b 3 . . 
+. 3 b 3 8 8 8 9 8 8 8 3 b 3 . . 
+. 3 3 3 8 8 8 8 8 8 8 3 3 3 . . 
+. . . 3 3 3 3 3 3 3 3 3 . . . . 
+. . . 3 f 3 . . . 3 f 3 . . . . 
+. . . 3 3 3 . . . 3 3 3 . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="P(Ao`;OD$eK07(ZehpD_"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block></xml>
